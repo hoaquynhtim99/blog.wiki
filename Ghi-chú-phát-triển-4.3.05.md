@@ -2,6 +2,7 @@
 
 ```sql
 INSERT INTO `nv4_vi_blog_config` (`config_name`, `config_value`) VALUES ('emailWhenComment', '0');
+INSERT INTO `nv4_vi_blog_config` (`config_name`, `config_value`) VALUES ('emailWhenCommentList', '');
 ```
 
 ### Phát triển chức năng bài viết tức thời
