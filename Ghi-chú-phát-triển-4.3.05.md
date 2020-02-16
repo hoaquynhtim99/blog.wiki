@@ -1,3 +1,9 @@
+### Gửi email khi có bình luận mới
+
+```sql
+INSERT INTO `nv4_vi_blog_config` (`config_name`, `config_value`) VALUES ('emailWhenComment', '0');
+```
+
 ### Phát triển chức năng bài viết tức thời
 
 **Các cấu hình**
