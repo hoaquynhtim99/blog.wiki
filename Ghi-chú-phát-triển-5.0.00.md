@@ -3,6 +3,7 @@
 ```sql
 ALTER TABLE `nv5_vi_blog_rows` ADD `post_mode` VARCHAR(10) NOT NULL DEFAULT 'editor' COMMENT 'Chế độ viết bài' AFTER `status`, ADD INDEX `post_mode` (`post_mode`);
 INSERT INTO `nv5_vi_blog_config` (`config_name`, `config_value`) VALUES ('postingMode', 'editor');
+ALTER TABLE `nv5_vi_blog_rows_detail` ADD `markdown_text` LONGTEXT NOT NULL COMMENT 'Nội dung dạng Markdown' AFTER `bodyhtml`;
 ```
 
 ### Thay đổi bảng dữ liệu
