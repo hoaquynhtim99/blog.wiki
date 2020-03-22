@@ -1,3 +1,9 @@
+### Chế độ viết bài
+
+```sql
+INSERT INTO `nv5_vi_blog_config` (`config_name`, `config_value`) VALUES ('postingMode', 'editor');
+```
+
 ### Thay đổi bảng dữ liệu
 
 - Đổi bảng `_data_1` thành `_rows_detail` nếu có _data_2, _data_3 ... thì merge nó vào thành 1 bảng
@@ -18,5 +24,3 @@ ALTER TABLE `nv5_vi_blog_rows_detail` PARTITION BY RANGE (id) PARTITIONS 10 (
     PARTITION p9 VALUES LESS THAN (1000000) ENGINE = InnoDB
 );
 ```
-
-
