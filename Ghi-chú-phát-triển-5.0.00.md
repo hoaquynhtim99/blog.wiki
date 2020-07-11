@@ -4,6 +4,7 @@
 ALTER TABLE `nv5_vi_blog_categories` ADD `image` VARCHAR(250) NOT NULL DEFAULT '' COMMENT 'Ảnh chuyên mục' AFTER `alias`;
 ALTER TABLE `nv5_vi_blog_categories` CHANGE `weight` `weight_level` MEDIUMINT(8) UNSIGNED NOT NULL DEFAULT '0' COMMENT 'Thứ tự trong một cấp';
 ALTER TABLE `nv5_vi_blog_categories` ADD weight_all mediumint(8) unsigned NOT NULL DEFAULT '0' COMMENT 'Thứ tự toàn bộ' AFTER `weight_level`;
+ALTER TABLE `nv5_vi_blog_categories` ADD cat_level tinyint(1) unsigned NOT NULL DEFAULT '1' COMMENT 'Cấp, bắt đầu từ 1' AFTER `numposts`;
 ```
 
 ### Chế độ viết bài
