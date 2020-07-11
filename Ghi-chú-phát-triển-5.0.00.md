@@ -5,6 +5,9 @@ ALTER TABLE `nv5_vi_blog_categories` ADD `image` VARCHAR(250) NOT NULL DEFAULT '
 ALTER TABLE `nv5_vi_blog_categories` CHANGE `weight` `weight_level` MEDIUMINT(8) UNSIGNED NOT NULL DEFAULT '0' COMMENT 'Thứ tự trong một cấp';
 ALTER TABLE `nv5_vi_blog_categories` ADD weight_all mediumint(8) unsigned NOT NULL DEFAULT '0' COMMENT 'Thứ tự toàn bộ' AFTER `weight_level`;
 ALTER TABLE `nv5_vi_blog_categories` ADD cat_level tinyint(1) unsigned NOT NULL DEFAULT '1' COMMENT 'Cấp, bắt đầu từ 1' AFTER `numposts`;
+ALTER TABLE `nv5_vi_blog_categories`
+ADD subcat_num tinyint(1) unsigned NOT NULL DEFAULT '0' COMMENT 'Số chuyên mục con' AFTER `weight_all`,
+ADD subcat_ids varchar(250) NOT NULL DEFAULT '' COMMENT 'ID các chuyên mục con, cách nhau dấu phảy' AFTER `subcat_num`;
 ```
 
 ### Chế độ viết bài
