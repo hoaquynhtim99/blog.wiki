@@ -1,3 +1,9 @@
+### Thay đổi quản lý chuyên mục
+
+```sql
+ALTER TABLE `nv5_vi_blog_categories` ADD `image` VARCHAR(250) NOT NULL DEFAULT '' COMMENT 'Ảnh chuyên mục' AFTER `alias`;
+```
+
 ### Chế độ viết bài
 
 ```sql
