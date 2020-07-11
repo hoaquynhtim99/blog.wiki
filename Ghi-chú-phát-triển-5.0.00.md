@@ -8,6 +8,7 @@ ALTER TABLE `nv5_vi_blog_categories` ADD cat_level tinyint(1) unsigned NOT NULL 
 ALTER TABLE `nv5_vi_blog_categories`
 ADD subcat_num tinyint(1) unsigned NOT NULL DEFAULT '0' COMMENT 'Số chuyên mục con' AFTER `weight_all`,
 ADD subcat_ids varchar(250) NOT NULL DEFAULT '' COMMENT 'ID các chuyên mục con, cách nhau dấu phảy' AFTER `subcat_num`;
+ALTER TABLE `nv5_vi_blog_categories` DROP `numsubs`;
 ```
 
 ### Chế độ viết bài
