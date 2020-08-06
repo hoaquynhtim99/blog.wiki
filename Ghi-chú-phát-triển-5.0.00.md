@@ -1,3 +1,10 @@
+### Thêm cấu hình ảnh mặc định
+
+```sql
+INSERT INTO `nv5_vi_blog_config` (`config_name`, `config_value`) VALUES ('defaultPostImage', '');
+```
+
+
 ### Hỗ trợ IP 6
 
 ```
